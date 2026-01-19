@@ -1,5 +1,5 @@
 {
-    "name": "onshape-mcp-server",
+    "name": "@iflow-mcp/blamy-onshape-mcp",
     "version": "0.0.1",
     "description": "MCP server for Onshape",
     "license": "MIT",
@@ -8,7 +8,7 @@
     "bugs": "https://github.com/blamy/onshape-mcp-server/issues",
     "type": "module",
     "bin": {
-        "onshape-mcp-server": "dist/index.js"
+        "iflow-mcp-blamy-onshape-mcp": "dist/index.js"
     },
     "files": [
         "dist"
@@ -24,6 +24,7 @@
     "dependencies": {
         "@modelcontextprotocol/sdk": "1.10.1",
         "diff": "^5.1.0",
+        "dotenv": "^17.2.3",
         "glob": "^10.3.10",
         "minimatch": "^10.0.1",
         "node-fetch": "^2.7.0",

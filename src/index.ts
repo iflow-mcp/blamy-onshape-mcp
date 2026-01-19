@@ -9,4 +9,10 @@ if (import.meta.url === import.meta.resolve(process.argv[1])) {
   // CLI entry point code here
   console.log('Onshape MCP Server starting...');
   // Initialize and start the server when run directly
-} 
+  import('./server.js').then(({ startServer }) => {
+    startServer().catch(error => {
+      console.error('Failed to start server:', error);
+      process.exit(1);
+    });
+  });
+}

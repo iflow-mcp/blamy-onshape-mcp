@@ -1222,4 +1222,4 @@ async function startServer() {
     console.log("Client connected. Server is ready.");
 }
 
-startServer().catch(console.error);
+export { startServer };
